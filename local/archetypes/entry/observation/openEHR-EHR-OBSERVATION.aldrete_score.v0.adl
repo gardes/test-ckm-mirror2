@@ -5,6 +5,16 @@ concept
 	[at0000]	-- Aldrete score
 language
 	original_language = <[ISO_639-1::en]>
+	translations = <
+		["am"] = <
+			language = <[ISO_639-1::am]>
+			author = <
+				["name"] = <"Mr Ocean">
+				["organisation"] = <"Ocean Informatics">
+				["email"] = <"sebastian.garde@oceaninformatics.com">
+			>
+		>
+	>
 description
 	original_author = <
 		["name"] = <"Konstantinos Kalliamvakos">
@@ -21,6 +31,12 @@ description
 			misuse = <"">
 			copyright = <"© Cambio CDS, openEHR Foundation">
 		>
+		["am"] = <
+			language = <[ISO_639-1::am]>
+			purpose = <"*To record the results for each component parameter and their total sum for the Aldrete score.(en)">
+			use = <"*Use to record the results for each component parameter and their total sum for the Aldrete score.(en)">
+			misuse = <"">
+		>
 	>
 	lifecycle_state = <"in_development">
 	other_contributors = <"Heather Leslie, Atomica Informatics, Australia", ...>
@@ -32,8 +48,8 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"FEB715F979F8F91CE8FE499D9B6D0779">
-		["build_uid"] = <"b2cec21d-f4a4-45ea-bff7-e7318d6137ab">
+		["MD5-CAM-1.0.1"] = <"13EBCB32478705AABAA2B688218E4A9C">
+		["build_uid"] = <"d7329a49-c5ac-4ea8-8f03-d1080460f790">
 		["revision"] = <"0.0.1-alpha">
 	>
 
@@ -220,6 +236,118 @@ ontology
 					text = <"Extension">
 					description = <"Additional information required to extend the model with local content or to align with other reference models or formalisms.">
 					comment = <"For example: local information requirements; or additional metadata to align with FHIR.">
+				>
+			>
+		>
+		["am"] = <
+			items = <
+				["at0000"] = <
+					text = <"*Aldrete score(en)">
+					description = <"*An assessment score used to evaluate recovery after anaesthesia and patient readiness to be discharged from a post-anaesthesia care unit (PACU).(en)">
+				>
+				["at0001"] = <
+					text = <"Event Series">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"*Any event(en)">
+					description = <"*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)">
+				>
+				["at0003"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0004"] = <
+					text = <"*Activity(en)">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"*Unable to move extremities voluntarily or on command(en)">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"*Able to move 2 extremities voluntarily or on command(en)">
+					description = <"">
+				>
+				["at0007"] = <
+					text = <"*Able to move 4 extremities voluntarily or on command(en)">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"*Respiration(en)">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"*Apnoeic(en)">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"*Dyspnoea or limited breathing(en)">
+					description = <"">
+				>
+				["at0011"] = <
+					text = <"*Able to breathe deeply and cough freely(en)">
+					description = <"">
+				>
+				["at0012"] = <
+					text = <"*Circulation(en)">
+					description = <"">
+				>
+				["at0013"] = <
+					text = <"*BP ±50% of pre-anaesthetic level(en)">
+					description = <"">
+				>
+				["at0014"] = <
+					text = <"*BP between 20-49% of pre-anaesthetic level(en)">
+					description = <"">
+				>
+				["at0015"] = <
+					text = <"*BP ±20% of pre-anaesthetic level(en)">
+					description = <"">
+				>
+				["at0016"] = <
+					text = <"*Consciousness(en)">
+					description = <"">
+				>
+				["at0017"] = <
+					text = <"*Not responding(en)">
+					description = <"">
+				>
+				["at0018"] = <
+					text = <"*Arousable on calling(en)">
+					description = <"">
+				>
+				["at0019"] = <
+					text = <"*Fully awake(en)">
+					description = <"">
+				>
+				["at0020"] = <
+					text = <"*Colour(en)">
+					description = <"">
+				>
+				["at0021"] = <
+					text = <"*Cyanotic(en)">
+					description = <"">
+				>
+				["at0022"] = <
+					text = <"*Pale, dusky, blotchy, jaundiced, or other(en)">
+					description = <"">
+				>
+				["at0023"] = <
+					text = <"*Normal(en)">
+					description = <"">
+				>
+				["at0024"] = <
+					text = <"*Total score(en)">
+					description = <"*The total sum of each component parameter for the Aldrete score.(en)">
+				>
+				["at0025"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0026"] = <
+					text = <"*Extension(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms.(en)">
 				>
 			>
 		>

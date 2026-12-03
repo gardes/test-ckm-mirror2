@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=f834132a-0c7b-4954-b611-8f843ebd4c7e)
+﻿archetype (adl_version=1.4; uid=6076fa30-016a-417a-9056-3b0c30101f62)
 	openEHR-EHR-CLUSTER.radiotherapy.v0
 
 concept
@@ -64,8 +64,8 @@ http://www.tumorzentren.de">
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"38D1F7AD52E3D9251FF940DB0F463992">
-		["build_uid"] = <"7032aa8e-d2c6-41d6-a88d-07ad593bc036">
+		["MD5-CAM-1.0.1"] = <"2D463B7A08B1D291189004611AB7B0AA">
+		["build_uid"] = <"fb66c320-e278-4848-88d7-edbc8bf423a3">
 		["revision"] = <"0.0.1-alpha">
 	>
 

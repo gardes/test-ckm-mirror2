@@ -17,8 +17,9 @@ language
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
 			author = <
-				["name"] = <"Anca Heyd">
-				["organisation"] = <"Dips ASA">
+				["name"] = <"Anca Heyd, Liv Laugen, Vebjørn Arntzen">
+				["organisation"] = <"Dips ASA, ​Oslo University Hospital, Norway">
+				["email"] = <"liv.laugen@ous-hf.no, varntzen@ous-hf.no">
 				["ahe@dips.no"] = <"ahe@dips.no">
 			>
 		>
@@ -48,7 +49,7 @@ description
 		["name"] = <"Sam Heard">
 		["organisation"] = <"Ocean Informatics">
 		["email"] = <"sam.heard@oceaninformatics.com">
-		["date"] = <"18/06/2010">
+		["date"] = <"2010-06-18">
 	>
 	details = <
 		["de"] = <
@@ -58,15 +59,17 @@ description
 Dieser Archetyp ist bewusst als Archetyp der Klasse CLUSTER konzipiert, sodass das Zitieren durch Einfügen in einen Slot im Kontext anderer Archetypen oder als eigenständige Instanz innerhalb des spezifischen Archetyps EVALUATION.citation erfolgen kann.">
 			keywords = <"Zitat", "Referenz">
 			misuse = <"">
+			copyright = <"© openEHR Foundation">
 		>
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
-			purpose = <"For å gjøre det mulig å inkludere spesifikk helseinformasjon, som er lagret en annen plass i pasientens journal, i den aktuelle kliniske dokumentasjonen.">
-			use = <"Brukes for å henvise til informasjon som er lagret en annen plass i samme elektronsik pasientjournal eller ekstern til den aktive elektronsike pasientjournalen, slik at den kan inkluderes i det aktuelle dokumentet, som opprettes aktuelt. For eksempel kan en utskrivingsrapport inkludere en henvising til laboratoriefunn heller enn å duplisere alle laboratoriefunnene. 
-Denne arketypen er bevist designet som CLUSTER arketype, slik at hnvisningen kan gjøres via en slot innenfor kontaksten av andre arketyper, eller som en selvstendig instans innenfor den spesifikke EVALUATION.citation arketypen.">
-			keywords = <"henvisning", "referens">
+			purpose = <"For å gjøre det mulig å inkludere i den gjeldende pasientjournalen spesifikk helseinformasjon som er lagret andre steder.">
+			use = <"Brukes for å henvise til informasjon, som enten er lagret et annet sted i den elektroniske pasientjournalen (EPJ) enn det aktuelle dokumentet, eller lagret eksternt, men som det ønskes å refereres til. For eksempel kan en epikrise inkludere en referanse til et laboratoriesvar heller enn å duplisere hele laboratoriesvaret. 
+
+Denne arketypen er bevist designet som en CLUSTER arketype, slik at referansen kan gjøres via en innsettingsspor (SLOT) i andre arketyper, eller som en selvstendig instans innenfor den spesifikke EVALUATION.citation arketypen.">
+			keywords = <"henvisning", "refereanse">
 			misuse = <"">
-			copyright = <"© copyright (c) 2010 openEHR Foundation, openEHR Foundation">
+			copyright = <"© openEHR Foundation">
 		>
 		["pt-br"] = <
 			language = <[ISO_639-1::pt-br]>
@@ -75,133 +78,16 @@ Denne arketypen er bevist designet som CLUSTER arketype, slik at hnvisningen kan
 Este arquétipo está deliberadamente projetado como uma classe de arquétipo CLUSTER de forma que a citação possa ser feita por meio de inserção em um slot dentro do contexto de outros arquétipos ou como uma instancia independente dentro do arquétipo específico EVALUATION.citation.">
 			keywords = <"citação", "referência">
 			misuse = <"">
-			copyright = <"© copyright (c) 2010 openEHR Foundation, openEHR Foundation">
+			copyright = <"© openEHR Foundation">
 		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To enable specific sections of health information that are stored elsewhere to be included within the current clinical record.">
 			use = <"Use to reference information that is stored elsewhere in the same EHR or external to the active EHR, so that it can be included in the current document or message that is being created.  For example, a discharge summary may include the summary report of a laboratory test through the use of this citation archetype, rather than duplicating the whole laboratory report.
-This archetype is deliberately designed as a CLUSTER class archetype so that the citation can be made via insertion into a slot within the context of other archetypes, or as a standalone instance within the specific EVALUATION.citation archetype.
-
-# Markdown syntax guide
-
-*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)
-
-## Emphasis
-
-*This text will be italic*  
-_This will also be italic_
-
-**This text will be bold**  
-__This will also be bold__
-
-_You **can** combine them_
-
-## Lists
-
-H~2~O 
-x^2^
-
-## Using html tags:
-
-H<sub>2</sub>O
-x<sup>2</sup>
-
-
-For example, in hey ~~you~~, you will be rendered as strikethrough text.
-
-
-### Unordered
-
-* Item 1
-* Item 2
-* Item 2a
-* Item 2b
-    * Item 3a
-    * Item 3b
-
-### Unordered using hyphen
-
-- Item 1 
-- Item 2
-    - Item 2.1
-    - Item 2.2
-- Item 3
- 
- 
- 
-Use cases include, but are not limited to:
-- simultaneously record the chronological age and adjusted age alongside child growth parameters;
-- record the age of an individual at the time of recording as context for the other content in a document, such as the age of a child at the time of referral;
-- record the age of the mother (designated as the subject of care at ENTRY level) at the time of recording within a newborn's record; or
-- the age of an individual at the time of filling out a health assessment questionnaire.
-- the basis for calculated reference values for physiological measurements. For example in the CHA₂DS₂-VASc score archetype.
-
- 
-
-### Ordered
-
-1. Item 1
-2. Item 2
-3. Item 3
-    1. Item 3a
-    2. Item 3b
-
-## Images
-
-![This is an alt text.](http://127.0.0.1:8889/ckm/picture?assetname=logo-header \"This is a sample image.\")
-
-## Links
-
-You may be using [Markdown Live Preview](https://markdownlivepreview.com/).
-
-<div>Testing a div. This is not supposed to be interpreted as html.</div>
-<b>Bold via b tag - again, should this be just interpreted as such? no...</b>
-<u>Underline via u tag - should we allow this? maybe...</u>
-
-## Blockquotes
-
-> Markdown is a lightweight markup language with plain-text-formatting syntax, created in 2004 by John Gruber with Aaron Swartz.
->
->> Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.
-
-## Tables
-
-| Left columns  | Right columns |
-| ------------- |:-------------:|
-| left foo      | right foo     |
-| left bar      | right bar     |
-| left baz      | right baz     |
-
-## Headers
-
-# This is a Heading h1
-## This is a Heading h2
-###### This is a Heading h6
-
-
-# now some ways to represent a hr
-
-***
-
----
-
-_________________
-
-
-## Blocks of code
-
-```
-let message = 'Hello world';
-alert(message);
-```
-
-## Inline code
-
-This web site is using `markedjs/marked`.">
+This archetype is deliberately designed as a CLUSTER class archetype so that the citation can be made via insertion into a slot within the context of other archetypes, or as a standalone instance within the specific EVALUATION.citation archetype.">
 			keywords = <"citation", "reference">
 			misuse = <"">
-			copyright = <"© copyright (c) 2010 openEHR Foundation, openEHR Foundation">
+			copyright = <"© openEHR Foundation">
 		>
 		["ar-sy"] = <
 			language = <[ISO_639-1::ar-sy]>
@@ -211,7 +97,7 @@ This web site is using `markedjs/marked`.">
 و قد تم تعمد تصميم هذا النموذج على هيئة فئة نماذج (عنقود) حتى يتم إدراج المرجعية في شرفة في سياق النماذج الأخرى, أو كمعلومة مستقلة في النموذج المخصص (تقييم. اقتباس).">
 			keywords = <"الاقتباس", "المرجع">
 			misuse = <"">
-			copyright = <"© copyright (c) 2010 openEHR Foundation, openEHR Foundation">
+			copyright = <"© openEHR Foundation">
 		>
 		["zh-cn"] = <
 			language = <[ISO_639-1::zh-cn]>
@@ -220,45 +106,43 @@ This web site is using `markedjs/marked`.">
 This archetype is deliberately designed as a CLUSTER class archetype so that the citation can be made via insertion into a slot within the context of other archetypes, or as a standalone instance within the specific EVALUATION.citation archetype.(en)">
 			keywords = <"*citation(en)", "*reference(en)">
 			misuse = <"">
-			copyright = <"© copyright (c) 2010 openEHR Foundation, openEHR Foundation">
+			copyright = <"© openEHR Foundation">
 		>
 	>
 	lifecycle_state = <"in_development">
-	other_contributors = <"Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR-SG Editor)", "Heather Leslie, Ocean Informatics, Australia", "Herbert Lom, Chief Inspector Charles Dreyfus of the French National Police, France (openEHR-SG Editor)", "Ian McNicoll, Ocean Informatics, Australia", "Mr Ocean, Ocean Informatics, Germany (openEHR-SG Editor)", "John Tore Valand, Helse Vest IKT, Norway (openEHR-SG Editor)">
+	other_contributors = <"Heather Leslie, Ocean Informatics, Australia", "Ian McNicoll, Ocean Informatics, Australia">
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/.">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
 		["references"] = <"">
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"C67646B900C18CA1629A3E331EEBDE3F">
-		["build_uid"] = <"84819d03-371f-4499-8b9f-fca7640f202c">
+		["MD5-CAM-1.0.1"] = <"DA2C4FA1BBEBDDA9C9E13EE31D97C437">
+		["build_uid"] = <"a90753d4-595a-46e7-9c96-fcbe8611865e">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	CLUSTER[at0000] matches {	-- Citation
+	CLUSTER[at0000] matches {    -- Citation
 		items cardinality matches {1..*; unordered} matches {
-			ELEMENT[at0004] occurrences matches {0..1} matches {	-- Description
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Description
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0001] occurrences matches {0..1} matches {	-- Citation
+			ELEMENT[at0001] occurrences matches {0..1} matches {    -- Citation
 				value matches {
 					DV_PARSABLE matches {*}
-					DV_MULTIMEDIA matches {
-						media_type matches {[openEHR::]}
-					}
+					DV_MULTIMEDIA matches {*}
 				}
 			}
-			ELEMENT[at0002] occurrences matches {0..1} matches {	-- URI to original data
+			ELEMENT[at0002] occurrences matches {0..1} matches {    -- URI to original data
 				value matches {
 					DV_URI matches {*}
 				}
 			}
-			ELEMENT[at0003] occurrences matches {0..1} matches {	-- Comment
+			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Comment
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -272,20 +156,7 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Citation">
-					description = <"Reference to information held elsewhere, in the same EHR or external to the EHR. 
-*This text will be italic*  
-_This will also be italic_
-
-**This text will be bold**  
-__This will also be bold__
-
-_You **can** combine them_
-
-## Lists
-
-H~2~O 
-x^2^
-">
+					description = <"Reference to information held elsewhere, in the same EHR or external to the EHR.">
 				>
 				["at0001"] = <
 					text = <"Citation">
@@ -293,21 +164,7 @@ x^2^
 				>
 				["at0002"] = <
 					text = <"URI to original data">
-					description = <"Link to the original data. 
-*This text will be italic*  
-_This will also be italic_
-
-**This text will be bold**  
-__This will also be bold__
-
-_You **can** combine them_
-
-## Lists
-
-H~2~O 
-x^2^">
-					comment = <"A comment  about the citation with a few chars 
-	test < fe > dwfer & test ' test ' ' test \" test.">
+					description = <"Link to the original data.">
 				>
 				["at0003"] = <
 					text = <"Comment">
@@ -322,8 +179,8 @@ x^2^">
 		["nb"] = <
 			items = <
 				["at0000"] = <
-					text = <"Sitering">
-					description = <"Sitering av informasjon som lagres en annen plass i samme elektronisk journal eller utenfor elektronisk journal.">
+					text = <"Referanse">
+					description = <"Referanse til informasjon som er lagret et annen sted, enten i samme elektronisk pasient journal (EPJ/EHR) eller utenfor den elektroniske pasientjournalen.">
 				>
 				["at0001"] = <
 					text = <"Sitering">

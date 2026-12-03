@@ -6,6 +6,14 @@ concept
 language
 	original_language = <[ISO_639-1::en]>
 	translations = <
+		["aa"] = <
+			language = <[ISO_639-1::aa]>
+			author = <
+				["name"] = <"Mr Ocean">
+				["organisation"] = <"Ocean Informatics">
+				["email"] = <"sebastian.garde@oceaninformatics.com">
+			>
+		>
 		["de"] = <
 			language = <[ISO_639-1::de]>
 			author = <
@@ -22,6 +30,14 @@ language
 				["email"] = <"silje.ljosland.bakke@helse-vest-ikt.no, john.tore.valand@helse-vest-ikt.no, terje.sagmyr@helse-vest-ikt.no">
 			>
 		>
+		["af"] = <
+			language = <[ISO_639-1::af]>
+			author = <
+				["name"] = <"Mr Ocean">
+				["organisation"] = <"Ocean Informatics">
+				["email"] = <"sebastian.garde@oceaninformatics.com">
+			>
+		>
 		["pt-br"] = <
 			language = <[ISO_639-1::pt-br]>
 			author = <
@@ -30,12 +46,36 @@ language
 				["email"] = <"ana.andrade@coreconsulting.com.br">
 			>
 		>
+		["zh-cn"] = <
+			language = <[ISO_639-1::zh-cn]>
+			author = <
+				["name"] = <"Lin Zhang">
+				["organisation"] = <"Freelancer">
+				["email"] = <"linforest@163.com">
+			>
+		>
 		["nl"] = <
 			language = <[ISO_639-1::nl]>
 			author = <
 				["name"] = <"Mattijs Kuhlmann">
 				["organisation"] = <"Nedap">
 				["email"] = <"mattijs.kuhlmann@nedap.com">
+			>
+		>
+		["es"] = <
+			language = <[ISO_639-1::es]>
+			author = <
+				["name"] = <"Julio de Sosa">
+				["organisation"] = <"Servei Català de la Salut">
+				["email"] = <"juliodesosa@catsalut.cat">
+			>
+		>
+		["sq"] = <
+			language = <[ISO_639-1::sq]>
+			author = <
+				["name"] = <"Mr Ocean">
+				["organisation"] = <"Ocean Informatics">
+				["email"] = <"sebastian.garde@oceaninformatics.com">
 			>
 		>
 	>
@@ -47,6 +87,40 @@ description
 		["date"] = <"2015-12-21">
 	>
 	details = <
+		["aa"] = <
+			language = <[ISO_639-1::aa]>
+			purpose = <"Qaafiyat luk axaw le sahlin ayfaafay akkek daylaabe, massoyna akkek ejensik xayyowte abnissoosa wagittaamal addatino yaysarreqeenimi.">
+			use = <"Qaafiyat luk axaw le sahlin ayfaafay akkek daylaabe, massoyna akkek ejensik xayyowte abnissoosa wagittaamal addatino yaysarreqeenimi. Tah ekraaroh gexsit kattaataanam, yadwalih gitaak kee gufneh gaba kalti fan, tonnah kaadu yucsuben hanaawih gitak baxsitte axcih uddurruteenim kee duugaanam edde anuk. Tah elle takkem baxsale abnissoosa wagittaamal oytitte elle geytimtah tan ximmooma, kulli num tama archetype addat 'Pathway' careflow steps axcuk baxxaqisan.
+
+Tama archetype wagsiisak, sissin qaynatih ayfaafayitteh abnissoosa, inkih tan sissin qaynatih maqnissoh caagiidal baxsa le archetype akah takkennah abaanam. Ceelalloh edde anuk, takkay immay waado mali:
+- isih tatrusam lakmisa num fokkaaqo gufneh moddin daylaabel kalali hanaawih
+- ittallakle gufneh fiziyoteraapist xiinissoh aliiba kee lafoofih qoxxo; kee
+- qaafiyat caagidih essero elle hayta aracal, axcih naharsi caddoh dayli aracal, qaafiyat caddol geytimta aracal, axcih specialist, dayli aracal baxsale ayfaafay, fayi kee dayli aracal geytimta.
+
+Ossotinah xisne kee oytitte ayfaafay wagittaamal hadaf-baxsa le archetypes 'Ayfaf oytitte' slot, faxximta aracal culsaanam duudumtah.
+
+Ta archetype namma gital dubuk xoqoysil assam bictah:
+- xayyowteh tan ayfaafak inkih tan tasjiil; aw
+- qimmoh addah essero elle tan ayfaafayih caalat tasjiilih, baxsa le OBSERVATION archetypes luk, ayfaafay xayyooweh yan fokkaaqoh xalu tasjiilih edde yantifiqen - ceelalloh OBSERVATION.hearing_screening_result.
+
+Ayfaf xiinissot axawah tan uddur namma gitak tiyak teynal miraacimam duudah:
+Mangeelâ walet xoqoysimaanam- faxe gitih maaqattah abnissoh uddur kulli maaqattah ABTO waktih caalatat xoqoysimele.
+- Archetyped oyti liyyitte - 'Adwalih ayro/wakti' oyti liyyitte ayfaf elle gexsitak suge wakti tasjiilih hadaf le. Fiiruku: ACTION waktih attribute Scheduled pathway step wagsiisak, kliinikal taamah uddur elle gexsitak sugeh yan uddur, taamah uddur elle gexsitak sugeh yan ayro/wakti hinna.
+
+Abinah, inkinki ayfaafayitte ( ceelalloh, ambulatory hanaawi) inki adda akkeleeh, naharal elle maamrisan. Ayfaf wagittaamal addatino giti maaqattal ossimele, 'Ayfaf yumurruqeh'. Inki inki caalatal qagaaqagitak ayfaafay yaceenim amrimele, ta caalatal ‘Service delivered’ step wagsiisak oytitte kulli waktil qimmisaanam, ascossi taamah addat raqtam. ellecaboh ayfaf gufneh uddur, 'ayfaf yumurruqeh' abto tunkuttubeh ta amri away yumurruqeh yan caalat yanim taybulle.
+
+gersi caalatal, axcih nammeyhayto hanaawi, madabiinoh amri yanim bictah ayfaafah ramad le BARSIYYA. essero archetype. ta ABNI archetype lakal edde yantifiqqeenim taamah obsal malqo kee mannal amri yakkem.
+
+Ta ABTO archetypet duqaysimak oyti tasjiil inki inki qaynatih abnisso nummaak tekkem tascasse; tah mango uddur ayfaf mattaco isih takkay immay radde gibbatu hinnay gersi abnisso axcih ayfaf mattacoo uddurrutiyya. Ayfaafay madabiinoh amri yenek, ta amrih caalat oyti elle tasjiilime Gitih maaqattal xayyoowele. ceelalloh, ta archetypet duqaysimak gexsitih caalat tatrussoh essero baxsa le culmaamih addat tansiqirrime EHR gexsitih kassiisentitte umman 'gita' maaqattal:
+- tasjiil aysalu qimbisiyyi ayro/wakti tatrusso ( ayfaf aysalu); kee
+- tasjiil too tatrusso gaba kalteh, duddih xaagi edde anuk ayfaf xayyooweh ( ayfaf gaba kaleh).
+
+Taama abeenit elle sugtennal Ekraarisen &gt; Taddiira &gt; Active &gt; Completed states katayta waqdi, 'Sabab' wagsiisak lowsis abaanam faxximta - kalah, lowsis gitaak baxsa le sababitte lowsis abaanam faxximta.
+
+Ku maganak, openEHR Reference Model addal 'Wakti' attribute yan, tamah kulli gitih maaqattah abnisso elle gexsitta ayro kee wakti elle tamixxigem faxximta. Tah ayfaafay qimmiseh yan uddur (‘Ayfaf xayyoowe’ gitih maaqatta) hinnay ayfaafay elle geytimeh yan wakti (‘Ayfaf cabaanam’ gitah yan maaqatta) tasjiilih edde yantifiqen attribute kinni.">
+			keywords = <"tatrusso", "gufne", "foocat garayiyya">
+			misuse = <"Hadaf xissiime ACTION archetype faxximta taamah addat gexsittah tan taamah oytitte tasjiilih edde yantifiqeenim hinna, sabab akak kaxxa baxsale oytitte tasjiilih yan hinnay pathway step faxximtaamih taagah. ceelalloh: ABTO. gexsit hinnay ABTO. qaafiyat_ baritto.">
+		>
 		["de"] = <
 			language = <[ISO_639-1::de]>
 			purpose = <"Um Details über eine einfache, gesundheitsbezogene Dienstleistung oder Aktivität, die von einem Kliniker, einer Organisation oder einer Behörde erbracht wird, darzustellen.">
@@ -114,6 +188,39 @@ Dersom aktivitetene følger den vanlige flyten Planlagt > Tidfestet > Aktiv > Fu
 Vær oppmerksom på at i openEHR referansemodellen er det et \"Time\"-attributt, som er ment å registrere når hvert prosesstrinn i tjenesteaktiviteten ble utført. Dette er attributtet som skal brukes til å registrere starttidspunktet for tjenesteutføringen (ved å bruke prosesstrinnet 'Tjeneste utført') eller tidspunktet da tjenesten ble avbrutt (ved å bruke prosesstrinnet 'Tjeneste avbrutt').">
 			keywords = <"henvisning", "konsultasjon", "kontakt">
 			misuse = <"Skal ikke brukes til å registrere data om utførte aktiviteter som krever en spesialbygd ACTION-arketype fordi de har svært spesifikke data eller krav til prosesstrinn. For eksempel: ACTION.procedure eller ACTION.health_education.">
+		>
+		["af"] = <
+			language = <[ISO_639-1::af]>
+			purpose = <"*To record details about a simple health-related service or activity delivered by a clinician, organisation or agency.(en)">
+			use = <"*To record details about a simple health-related service or activity delivered by a clinician, organisation or agency. This includes tracking progress from planning, via scheduling and delivery to completion, as well as deviations from the intended care path such as postponement or cancellation. This is achieved by the recording of relevant data elements about specific activities, each of which are described as the 'Pathway' careflow steps in this archetype.
+
+The scope of this archetype deliberately encompasses activities for a broad range of clinical services, to act as a non-specific archetype for all non-complex use cases. Examples include, but are not limited to:
+- self-referral by a patient for a check-up visit to a dentist for preventive care
+- a series of visits to a physiotherapist for management of a musculoskeletal strain; and
+- a referral from a requesting healthcare provider, such as a primary care clinician, to a receiving healthcare provider, such as a specialist, for the patient to receive a specific service, advice or care.
+
+Additional structured and detailed information about the service can be captured using purpose-specific archetypes inserted into the 'Service detail' slot, where required.
+
+This archetype may only be used in two ways:
+- as a full record of the service that was delivered; or
+- as a framework to record primarily the state of the requested service, with separate OBSERVATION archetypes used to record the actual test results for the delivered service - for example OBSERVATION.hearing_screening_result.
+
+Timings related to service management can be managed in one of two ways:
+- Using the reference model - the time for performance of any pathway step will use the ACTION time attribute for each step.
+- Archetyped data elements - the 'Scheduled date/time' data element is intended to record the time when the service was intended to be carried out. Note: the corresponding ACTION time attribute for the Scheduled pathway step will record the time that the clinical activity was scheduled into a system, not the intended date/time on which the activity is intended to be carried out.
+
+In practice, some services (for example, in ambulatory care) will occur once and not be ordered in advance. The details about the service will be added against the pathway step, 'Service completed'. In some cases a recurring service will be ordered, and in this situation data against the 'Service delivered' step will be recorded on each occasion, leaving the instruction in the active state. When the last delivery of the service is recorded, the 'Service completed' action is recorded showing that this order is now in the completed state.
+
+In other situations, such as secondary care, there may be a formal order for a service using a corresponding INSTRUCTION.request archetype. This ACTION archetype can then be used to record the workflow of when and how the order has been carried out.
+
+Recording information using this ACTION archetype indicates that some sort of activity has actually occurred; this will usually be the service delivery itself but may be a failed attempt or another activity such as postponement of the service delivery. If there is a formal order for the service, the state of this order is represented by the Pathway step against which the data is recorded. For example, using this archetype the progressing state of a referral request may be recorded through separate entries in the EHR progress notes at each 'Pathway' step:
+- record the scheduled Start date/time for the referral (Service scheduled); and
+- record that the referral has been completed, potentially including information about the service delivered (Service completed).
+
+When the activities follow the usual Planned > Scheduled > Active > Completed states, recording a 'Reason' is not usually necessary - rather, it is usually used to record the reason for deviation from the typical care pathway.
+
+Please note that in the openEHR Reference Model there is a 'Time' attribute, which is intended to record the date and time at which each pathway step of the Action was performed. This is the attribute to use to record the start of the service (using the 'Service delivered' pathway step) or the time that the service was aborted (using the 'Service abandoned' pathway step).(en)">
+			misuse = <"*Not to be used to record data about activities carried out for activities that require a purpose built ACTION archetype because they have very specific data recording or pathway step requirements. For example: ACTION.procedure or ACTION.health_education.(en)">
 		>
 		["pt-br"] = <
 			language = <[ISO_639-1::pt-br]>
@@ -184,6 +291,40 @@ Please note that in the openEHR Reference Model there is a 'Time' attribute, whi
 			misuse = <"Not to be used to record data about activities carried out for activities that require a purpose built ACTION archetype because they have very specific data recording or pathway step requirements. For example: ACTION.procedure or ACTION.health_education.">
 			copyright = <"© openEHR Foundation, Northern Territory Department of Health (Australia)">
 		>
+		["zh-cn"] = <
+			language = <[ISO_639-1::zh-cn]>
+			purpose = <"旨在用于记录关于临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动的详情。">
+			use = <"旨在用于记录关于临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动的详情。其中包括追踪从计划编制/规划、排程/排期、提供/交付服务直至完成的整个过程的进展情况，以及相对于既定照护服务/诊疗路径的偏差/偏离情况（如服务延期或取消）。为此，实现的方式就是，在本原始型当中，记录特定活动的相关数据元，并将这些数据元均描述为“路径”（Pathway）照护服务/诊疗流程步骤。
+
+本原始型的适用范围有意涵盖了各类临床服务的活动，旨在作为适用于所有非复杂用例的通用原始型。示例包括但不限于：
+- 患者为接受预防性照护/诊疗服务，自行提出的牙科健康检查转诊；
+- 患者因肌肉骨骼劳损接受治疗而前往物理治疗师处的一系列就诊；
+- 转诊：由请求方健康医疗服务提供者（如初级保健/基层临床医务人员）将患者转诊至接收方健康医疗服务提供者（如专科医生），以便让患者获得特定的服务、建议或照护/诊疗服务。
+
+如需记录有关该服务的更多结构化详情，可在“服务详情”（Service detail）插槽中插入专用原始型。
+
+仅可采取下列两种方式来使用本原始型：
+- 作为关于所提供服务的完整记录；
+- 作为主要记录所请求服务的状态的框架，同时利用单独的观察类原始型（OBSERVATION）来记录所提供服务的实际观察（检验/检查）结果，如观察类听力筛查结果原始型（OBSERVATION.hearing_screening_result）。
+
+可以采取下列两种方式之一来管理那些与服务[项目]管理相关的时间：
+- 利用参考模型：任何路径步骤的执行时间均会采用各步骤的行动类（ACTION）时间属性。
+- 原始型化数据元：“所排程的日期/时间”（Scheduled date/time）数据元旨在用于记录当时预定执行此项服务的时间。注：“已排程”（Scheduled）路径步骤相应的行动类时间属性，将记录的是当时将此项临床活动排程到系统当中的时间，而并非预定开展/执行此项活动的预定日期/时间。
+
+在实际工作中，部分的服务（如门诊照护/诊疗过程中）为即时开展，仅会发生一次，无需提前下达医嘱。关于此类服务的详情，将会在“服务已完成”（Service completed）路径步骤下录入相关的数据。在某些情况下，会下达关于重复型服务的医嘱，而此时，对于此类服务的每次重复，将会在“服务已提供”（Service delivered）路径步骤下记录相关的数据，并保持服务医嘱处于有效状态。当记录最后一次的服务提供情况时，则记录的是“服务已完成”行动，以表明此项服务医嘱已处于已完成状态。
+
+在其他的情况下（如二级照护/诊疗服务），可能会利用相应的指令类请求原始型（INSTRUCTION.request）来表达针对特定服务的正式医嘱。随后，则可以利用这一行动类原始型来记录关于开展/执行此项医嘱的时间和方式等工作流信息。
+
+采用这一行动类原始型来记录信息，表明已实际发生某项活动；此项活动通常为相应的服务提供过程本身，但也可能是一次失败的尝试，或者是其他的活动（如服务提供的延期）。若此项服务存在正式的医嘱，则会采用相应的“路径”步骤来表达该项医嘱的状态。例如，在每个“路径”步骤当中，可以在电子健康档案（EHR）病程/进展记录里，采用单独的条目来记录转诊请求的进展状态：
+- 记录转诊的已排程的开始日期/时间（“服务已排程”）；
+- 记录转诊已完成，并且有可能包括所提供服务的相关信息（“服务已完成”）。
+
+当活动遵循的是“计划中（Planned）> 已排程（Scheduled）> 进行中（Active）> 已完成（Completed）”的常规状态流程时，通常无需记录“原因”（Reason）；该原因字段通常用于记录偏离常规诊疗/照护服务路径的原因。
+
+请注意，在openEHR参考模型当中，存在“时间”（Time）属性，旨在用于记录相应“行动”（Action）之中每个路径步骤的执行日期和时间。而且，服务开始时间（需采用“服务已提供”路径步骤）或服务中止时间（需采用“服务已中止”路径步骤）也都将采用该属性来记录。">
+			keywords = <"服务", "服务项目", "转诊", "转诊介绍", "转介", "推荐", "推介", "就诊", "就医", "访视", "就医", "就医过程", "接触", "健康医疗服务接触">
+			misuse = <"并非旨在用于记录关于所开展/执行的那些需要采用专用行动类原始型的活动的数据，因为此类活动有着非常特殊的数据记录要求或路径步骤要求。例如：行动类操作原始型（ACTION.procedure）或行动类健康宣教原始型（ACTION.health_education）。">
+		>
 		["nl"] = <
 			language = <[ISO_639-1::nl]>
 			purpose = <"Om gegevens vast te leggen over een eenvoudige gezondheidsgerelateerde dienst of activiteit geleverd door een arts, organisatie of instantie.">
@@ -218,9 +359,76 @@ Let op dat er in het openEHR Referentiemodel een attribuut 'Tijd' is, dat bedoel
 			keywords = <"verwijzing", "bezoek">
 			misuse = <"Niet te gebruiken om gegevens vast te leggen over uitgevoerde activiteiten voor activiteiten waarvoor een speciaal gebouwd ACTION-archetype nodig is omdat zij zeer specifieke vereisten inzake gegevensregistratie of trajectstappen hebben. Bijvoorbeeld: ACTION.procedure of ACTION.health_education.">
 		>
+		["es"] = <
+			language = <[ISO_639-1::es]>
+			purpose = <"Registrar los detalles de un servicio o actividad sanitaria sencilla prestada por un médico, una organización o una agencia.">
+			use = <"Registrar los detalles de un servicio o actividad sanitaria sencilla prestada por un médico, una organización o una agencia. Esto incluye el seguimiento del progreso desde la planificación, pasando por la programación y la prestación, hasta la finalización, así como las desviaciones de la ruta asistencial prevista, como el aplazamiento o la cancelación. Esto se consigue mediante el registro de elementos de datos relevantes sobre actividades específicas, cada una de las cuales se describe en este arquetipo como los pasos del flujo asistencial de la \"ruta\".
+
+El alcance de este arquetipo abarca deliberadamente actividades para una amplia gama de servicios clínicos, con el fin de actuar como un arquetipo no específico para todos los casos de uso no complejos. Algunos ejemplos son:
+- autoderivación de un paciente para una visita de revisión a un dentista con fines preventivos
+- una serie de visitas a un fisioterapeuta para el tratamiento de una distensión musculoesquelética; y
+- derivación de un profesional sanitario, por ejemplo un médico de atención primaria, a otro profesional sanitario, por ejemplo un especialista, para que el paciente reciba un servicio, consejo o atención específicos.
+
+Se puede registrar información adicional estructurada y detallada sobre el servicio utilizando arquetipos específicos insertados en el slot \"Detalle del servicio\", cuando sea necesario.
+
+Este arquetipo sólo puede utilizarse de dos maneras:
+- como registro completo del servicio prestado; o
+- como marco para registrar principalmente el estado del servicio solicitado, con arquetipos de tipo OBSERVATION separados para registrar los resultados reales de las pruebas del servicio prestado, por ejemplo OBSERVATION.hearing_screening_result.
+
+Los tiempos relacionados con la gestión de servicios pueden manejarse de dos maneras:
+- Utilizando el modelo de referencia - el tiempo para la realización de cualquier etapa del proceso utilizará el atributo de tiempo ACTION para cada etapa.
+- Elementos de datos arquetípicos - el elemento de datos \"Fecha/hora programada\" tiene por objeto registrar la hora en que estaba previsto realizar el servicio. Nota: el atributo de tiempo ACTION, correspondiente a la etapa 'Programado', registrará la hora en la que se programó la actividad clínica en un sistema, no la fecha/hora prevista en la que se pretende llevar a cabo la actividad.
+
+En la práctica, algunos servicios (por ejemplo, en atención ambulatoria) se producirán una vez y no se solicitarán con antelación. Los datos sobre el servicio se añadirán en la etapa \"Servicio prestado\". En algunos casos se solicitará un servicio recurrente, y, en esta situación, los datos contra la etapa \"Servicio prestado\" se registrarán en cada ocasión, dejando la instrucción en estado activo. Cuando se registra la última prestación del servicio, se registra la acción 'Servicio completado', mostrando que esta orden se encuentra ahora en estado completado.
+
+En otras situaciones, como en la atención secundaria, puede existir una orden formal para un servicio utilizando el correspondiente arquetipo INSTRUCTION.request. Este arquetipo ACTION puede utilizarse para registrar el flujo de trabajo de cuándo y cómo se ha llevado a cabo la orden.
+
+El registro de información mediante este arquetipo ACTION indica que se ha producido algún tipo de actividad; normalmente será la propia prestación del servicio, pero puede tratarse de un intento fallido u otra actividad, como el aplazamiento de la prestación del servicio. Si existe un pedido formal para el servicio, el estado de este pedido estará representado por la etapa del proceso contra la que se registran los datos. Por ejemplo, utilizando este arquetipo, el estado de progreso de una solicitud de derivación puede registrarse mediante entradas separadas en las notas de progreso de la HCE de cada etapa del proceso:
+- registrar la fecha/hora de inicio programada para la derivación (Servicio programado); y
+- registrar que la derivación se ha completado, incluyendo potencialmente información sobre el servicio prestado (Servicio completado).
+
+Cuando las actividades siguen los estados habituales Planificado > Programado > Activo > Completado, no suele ser necesario registrar un \"Motivo\", ya que suele utilizarse para registrar el motivo de la desviación del itinerario asistencial típico.
+
+Tenga en cuenta que en el Modelo de Referencia openEHR existe un atributo \"Tiempo\", cuyo objetivo es registrar la fecha y hora en que se realizó cada etapa de la Acción. Este es el atributo que debe utilizarse para registrar el inicio del servicio (utilizando la etapa \"Servicio prestado\") o el momento en que se interrumpió el servicio (utilizando la etapa \"Servicio abandonado\").">
+			keywords = <"referencia", "visita", "encuentro">
+			misuse = <"No debe utilizarse para registrar datos sobre actividades llevadas a cabo para tareas que requieran un arquetipo ACTION creado a tal efecto, ya que tienen requisitos muy específicos de registro de datos. Por ejemplo: ACTION.procedure o ACTION.health_education.">
+		>
+		["sq"] = <
+			language = <[ISO_639-1::sq]>
+			purpose = <"*To record details about a simple health-related service or activity delivered by a clinician, organisation or agency.(en)">
+			use = <"*To record details about a simple health-related service or activity delivered by a clinician, organisation or agency. This includes tracking progress from planning, via scheduling and delivery to completion, as well as deviations from the intended care path such as postponement or cancellation. This is achieved by the recording of relevant data elements about specific activities, each of which are described as the 'Pathway' careflow steps in this archetype.
+
+The scope of this archetype deliberately encompasses activities for a broad range of clinical services, to act as a non-specific archetype for all non-complex use cases. Examples include, but are not limited to:
+- self-referral by a patient for a check-up visit to a dentist for preventive care
+- a series of visits to a physiotherapist for management of a musculoskeletal strain; and
+- a referral from a requesting healthcare provider, such as a primary care clinician, to a receiving healthcare provider, such as a specialist, for the patient to receive a specific service, advice or care.
+
+Additional structured and detailed information about the service can be captured using purpose-specific archetypes inserted into the 'Service detail' slot, where required.
+
+This archetype may only be used in two ways:
+- as a full record of the service that was delivered; or
+- as a framework to record primarily the state of the requested service, with separate OBSERVATION archetypes used to record the actual test results for the delivered service - for example OBSERVATION.hearing_screening_result.
+
+Timings related to service management can be managed in one of two ways:
+- Using the reference model - the time for performance of any pathway step will use the ACTION time attribute for each step.
+- Archetyped data elements - the 'Scheduled date/time' data element is intended to record the time when the service was intended to be carried out. Note: the corresponding ACTION time attribute for the Scheduled pathway step will record the time that the clinical activity was scheduled into a system, not the intended date/time on which the activity is intended to be carried out.
+
+In practice, some services (for example, in ambulatory care) will occur once and not be ordered in advance. The details about the service will be added against the pathway step, 'Service completed'. In some cases a recurring service will be ordered, and in this situation data against the 'Service delivered' step will be recorded on each occasion, leaving the instruction in the active state. When the last delivery of the service is recorded, the 'Service completed' action is recorded showing that this order is now in the completed state.
+
+In other situations, such as secondary care, there may be a formal order for a service using a corresponding INSTRUCTION.request archetype. This ACTION archetype can then be used to record the workflow of when and how the order has been carried out.
+
+Recording information using this ACTION archetype indicates that some sort of activity has actually occurred; this will usually be the service delivery itself but may be a failed attempt or another activity such as postponement of the service delivery. If there is a formal order for the service, the state of this order is represented by the Pathway step against which the data is recorded. For example, using this archetype the progressing state of a referral request may be recorded through separate entries in the EHR progress notes at each 'Pathway' step:
+- record the scheduled Start date/time for the referral (Service scheduled); and
+- record that the referral has been completed, potentially including information about the service delivered (Service completed).
+
+When the activities follow the usual Planned > Scheduled > Active > Completed states, recording a 'Reason' is not usually necessary - rather, it is usually used to record the reason for deviation from the typical care pathway.
+
+Please note that in the openEHR Reference Model there is a 'Time' attribute, which is intended to record the date and time at which each pathway step of the Action was performed. This is the attribute to use to record the start of the service (using the 'Service delivered' pathway step) or the time that the service was aborted (using the 'Service abandoned' pathway step).(en)">
+			misuse = <"*Not to be used to record data about activities carried out for activities that require a purpose built ACTION archetype because they have very specific data recording or pathway step requirements. For example: ACTION.procedure or ACTION.health_education.(en)">
+		>
 	>
-	lifecycle_state = <"published">
-	other_contributors = <"Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "Maria Berggren, Region Uppsala, Sweden", "SB Bhattacharyya, Bhattacharyyas Clinical Records Research & Informatics LLP, India", "Hanne Marte Bårholm, Helse Vest IKT, Norway (openEHR Editor)", "Gunn Elin Blakkisrud, DIPS ASA, Norway", "Kåre Flø, DIPS ASA, Norway", "Heather Grain, Llewelyn Grain Informatics, Australia", "Mikkel Johan Gaup Grønmo, Regional forvaltning EPJ, Helse Nord, Norway (openEHR Editor)", "Evelyn Hovenga, EJSH Consulting, Australia", "Gunnar Jårvik, Helse Vest IKT AS, Norway", "Mika Kiviaho, Tietoevry, Finland", "Kanika Kuwelker, Helse Vest IKT, Norway (openEHR Editor)", "Liv Laugen, ​Oslo University Hospital, Norway, Norway (openEHR Editor)", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Mikael Nyström, Cambio Healthcare Systems AB, Sweden", "Bjørn Næss, DIPS ASA, Norway", "Marte Rime Bø, Direktoratet for e-helse, Norway", "Terje Sagmyr, Helse Vest IKT, Norway (openEHR Editor)", "Andre Smitt-Ingebretsen, Sørlandet sykehus HF, Norway", "Norwegian Review Summary, Norwegian Public Hospitals, Norway", "John Tore Valand, Helse Bergen, Norway (openEHR Editor)", "Marit Alice Venheim, Helse Vest IKT, Norway (openEHR Editor)", "Ina Wille, Helse-Vest RHF, Norway">
+	lifecycle_state = <"in_development">
+	other_contributors = <"Marit Alice Venheim, Helse Vest IKT, Norway (openEHR Editor)", "Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "Maria Berggren, Region Uppsala, Sweden", "SB Bhattacharyya, Bhattacharyyas Clinical Records Research & Informatics LLP, India", "Gunn Elin Blakkisrud, DIPS ASA, Norway", "Kåre Flø, DIPS ASA, Norway", "Heather Grain, Llewelyn Grain Informatics, Australia", "Evelyn Hovenga, EJSH Consulting, Australia", "Mikkel Johan Gaup Grønmo, Regional forvaltning EPJ, Helse Nord, Norway (openEHR Editor)", "Gunnar Jårvik, Helse Vest IKT AS, Norway", "Mika Kiviaho, Tietoevry Care, Finland", "Kanika Kuwelker, Helse Vest IKT, Norway (openEHR Editor)", "Liv Laugen, ​Oslo University Hospital, Norway, Norway", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Harald Lohm, test, Australia (openEHR Editor)", "Hanne Marte Bårholm, Helse Vest IKT, Norway (openEHR Editor)", "Mikael Nyström, Cambio Healthcare Systems AB, Sweden", "Bjørn Næss, DIPS ASA, Norway", "Marte Rime Bø, Direktoratet for e-helse, Norway", "Terje Sagmyr, Helse Vest IKT, Norway (openEHR Editor)", "Andre Smitt-Ingebretsen, Sørlandet sykehus HF, Norway", "Norwegian Review Summary, Norwegian Public Hospitals, Norway", "John Tore Valand, Helse Vest IKT, Norway", "Ina Wille, Helse-Vest RHF, Norway">
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
@@ -229,9 +437,9 @@ Let op dat er in het openEHR Referentiemodel een attribuut 'Tijd' is, dat bedoel
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"AD593E18455631079CCA895C6A3612C5">
-		["build_uid"] = <"f596dd3a-2cba-4dec-9d40-ecfefe33b142">
-		["revision"] = <"1.0.1">
+		["MD5-CAM-1.0.1"] = <"B2BDA31E98842ED10E5F9CDA65F2ED88">
+		["build_uid"] = <"a4aa57d4-99eb-4b3f-ab0a-83e9c32d9ee2">
+		["revision"] = <"1.0.6-alpha">
 	>
 
 definition
@@ -1181,6 +1389,656 @@ ontology
 				["at0036"] = <
 					text = <"Extra details">
 					description = <"Extra gestructureerde details over de service.">
+				>
+			>
+		>
+		["zh-cn"] = <
+			items = <
+				["at0000"] = <
+					text = <"服务">
+					description = <"临床医务人员、组织机构或代理机构/服务机构所提供的，简单的，与健康相关的服务或活动。">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"服务已编制计划">
+					description = <"目前已经为针对健康医疗服务提供者提出的服务请求编制了计划。">
+				>
+				["at0003"] = <
+					text = <"服务已排程">
+					description = <"目前已经为此项服务安排了预约。">
+				>
+				["at0004"] = <
+					text = <"服务已执行">
+					description = <"目前已经开展/执行此项服务（或一系列定期重复服务之中的某次单项服务）。">
+				>
+				["at0005"] = <
+					text = <"服务活动已完成">
+					description = <"所有的服务活动目前均已完成。">
+				>
+				["at0006"] = <
+					text = <"服务已终止">
+					description = <"在完成此项服务之前已停止了相应的转诊介绍。">
+				>
+				["at0008"] = <
+					text = <"服务已延期">
+					description = <"所计划的服务已推迟。">
+				>
+				["at0009"] = <
+					text = <"服务已取消">
+					description = <"所计划的服务在开始前已被取消。">
+				>
+				["at0010"] = <
+					text = <"服务已暂停">
+					description = <"目前已经中止了此项尚未完成的服务。">
+				>
+				["at0011"] = <
+					text = <"服务名称">
+					description = <"对所执行临床服务的标识。">
+					comment = <"例如：“肉瘤多学科团队（MDT）会诊” 或 “物理治疗转诊”。尽可能优先采用指定的术语标准对具体的服务名称加以编码。">
+				>
+				["at0012"] = <
+					text = <"原因">
+					description = <"关于当时开展/执行针对所标识服务的活动或诊疗/照护服务路径步骤的原因。">
+					comment = <"例如：关于取消或暂停此项服务的原因。并不一定要为预期的每个路径步骤记录相应的原因。本数据元旨在记录偏离典型服务提供流程的原因，例如：因 “患者发烧” 导致服务 “延期”，或系列服务之中的某次已排程的服务因 “患者改变主意” 而 遭到“取消”。注：可以利用指令类服务请求原始型（INSTRUCTION.service_request）来记录触发服务提供流程的临床适应证/指征。">
+				>
+				["at0013"] = <
+					text = <"描述">
+					description = <"适合于相应路径步骤的，关于此项服务的叙述性说明。">
+				>
+				["at0014"] = <
+					text = <"服务类型">
+					description = <"所执行服务的类型。">
+					comment = <"例如：“多学科团队（MDT）会诊” 或 “转诊”。">
+				>
+				["at0015"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"请求方标识符">
+					description = <"请求此项服务的健康医疗服务提供者或机构为其医嘱所分配的本地标识符。">
+					comment = <"该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “申请方/委托方标识符”（Placer Identifier）。">
+				>
+				["at0017"] = <
+					text = <"请求方">
+					description = <"关于请求此项服务的健康医疗服务提供者或机构的相关详情。">
+				>
+				["at0018"] = <
+					text = <"服务提供方标识符">
+					description = <"提供此项服务的机构为其医嘱所分配的标识符。">
+					comment = <"该标识符等同于健康医疗服务互操作型资源规范（FHIR）之中的 “执行方标识符”（Filler Identifier）。">
+				>
+				["at0019"] = <
+					text = <"接收方">
+					description = <"关于接收此项服务请求的健康医疗服务提供者或机构的相关详情。">
+				>
+				["at0021"] = <
+					text = <"序号">
+					description = <"此项指定临床服务的序号。">
+					comment = <"仅仅旨在与 “服务已提供” 路径步骤联合运用。例如：记录本次为所计划序列之中的第 3 次物理治疗预约。">
+				>
+				["at0023"] = <
+					text = <"服务已过期">
+					description = <"在转诊流程/服务节段（referral episode）完成之前相应的转诊介绍已失效。">
+				>
+				["at0025"] = <
+					text = <"所排程的日期/时间">
+					description = <"预定执行此项服务的日期和/或时间。">
+					comment = <"仅仅旨在与 “服务已排程” 路径步骤联合运用。">
+				>
+				["at0026"] = <
+					text = <"服务请求已发送">
+					description = <"目前已经发送了服务请求。">
+				>
+				["at0027"] = <
+					text = <"服务详情">
+					description = <"关于服务的结构化信息。">
+					comment = <"用于记录此项服务特定方面的结构化详情。">
+				>
+				["at0028"] = <
+					text = <"注释">
+					description = <"未在其他字段中记录的、与相关活动或诊疗路径步骤有关的补充文字说明。">
+				>
+				["at0029"] = <
+					text = <"多媒体表现形式">
+					description = <"用于呈现此项服务的数字图像、视频、图表或其他媒体资料。">
+				>
+				["at0031"] = <
+					text = <"扩展">
+					description = <"采集本地内容或者实现与其他参考模型/形式化体系之间进行协调统一所额外需的其他信息。">
+					comment = <"例如：旨在满足本地信息需求或实现与FHIR或CIMI等效项进行协调统一的额外元数据。">
+				>
+				["at0032"] = <
+					text = <"所计划的日期/时间">
+					description = <"预定执行服务的预计日期和/或时间。">
+					comment = <"所计划的日期 / 时间可表示为具体日期/时间、日期/时间区间、自计划编制之时起的持续时长或持续时长区间，或自由文本型/编码型文本。仅可结合 “服务计划中” 路径步骤使用。">
+				>
+				["at0035"] = <
+					text = <"服务请求已接收">
+					description = <"相应的服务提供者已收到服务请求。">
+				>
+				["at0036"] = <
+					text = <"其他详情">
+					description = <"关于此项服务的其他结构化详情。">
+				>
+			>
+		>
+		["es"] = <
+			items = <
+				["at0000"] = <
+					text = <"Servicio">
+					description = <"Servicio o actividad sanitaria sencilla prestada por un médico, una organización o una agencia.">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Servicio previsto">
+					description = <"Se planifica la petición de servicio al proveedor de asistencia sanitaria.">
+				>
+				["at0003"] = <
+					text = <"Servicio programado">
+					description = <"Se ha concertado una cita para el servicio.">
+				>
+				["at0004"] = <
+					text = <"Servicio prestado">
+					description = <"El servicio, o una actividad de una secuencia de actividades de servicio, se ha llevado a cabo.">
+				>
+				["at0005"] = <
+					text = <"Actividad de servicio finalizada">
+					description = <"Se han completado todas las actividades del servicio.">
+				>
+				["at0006"] = <
+					text = <"Servicio abandonado">
+					description = <"La derivación ha cesado antes de que se haya completado el servicio.">
+				>
+				["at0008"] = <
+					text = <"Servicio pospuesto">
+					description = <"El servicio previsto se ha pospuesto.">
+				>
+				["at0009"] = <
+					text = <"Servicio cancelado">
+					description = <"El servicio previsto se ha cancelado antes de su inicio.">
+				>
+				["at0010"] = <
+					text = <"Servicio suspendido">
+					description = <"El servicio se ha suspendido sin finalizar.">
+				>
+				["at0011"] = <
+					text = <"Nombre del servicio">
+					description = <"Identificación del servicio clínico prestado.">
+					comment = <"Por ejemplo: \"Reunión de la Unidad Multidisciplinar de Sarcomas \" o \"Derivación de fisioterapia\". Es preferible codificar el nombre del servicio específico con una terminología, siempre que sea posible.">
+				>
+				["at0012"] = <
+					text = <"Motivo">
+					description = <"Motivo por el que se llevó a cabo la actividad o fase del protocolo asistencial para el servicio identificado.">
+					comment = <"Por ejemplo: el motivo de la cancelación o suspensión del servicio. No es necesario registrar el motivo de cada etapa prevista del proceso. El objetivo de este dato es más bien recoger el motivo de cualquier desviación de un proceso típico de prestación de servicios, como \"Aplazado\" debido a que \"El paciente tenía fiebre\"; o una prestación programada como parte de una serie que pueda ser \"Cancelada\" debido a que \"El paciente cambió de opinión\". Nota: La indicación clínica para activar el proceso de prestación de servicios puede registrarse utilizando el arquetipo INSTRUCTION.service_request.">
+				>
+				["at0013"] = <
+					text = <"Descripción">
+					description = <"Descripción narrativa sobre el servicio, según corresponda a la etapa del proceso.">
+				>
+				["at0014"] = <
+					text = <"Tipo de servicio">
+					description = <"Tipo de servicio prestado.">
+					comment = <"Por ejemplo: \"Reunión UMD\" o \"Derivación\".">
+				>
+				["at0015"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"Identificador del solicitante">
+					description = <"El ID local asignado a la orden por el proveedor sanitario o la organización que solicita el servicio.">
+					comment = <"Equivale al Placer Identifier en FHIR.">
+				>
+				["at0017"] = <
+					text = <"Solicitante">
+					description = <"Datos del profesional sanitario u organización que solicita el servicio.">
+				>
+				["at0018"] = <
+					text = <"Identificador del proveedor de servicios">
+					description = <"El ID asignado a la orden por el proveedor que presta el servicio.">
+					comment = <"Equivale al Filler Identifier en FHIR.">
+				>
+				["at0019"] = <
+					text = <"Receptor">
+					description = <"Datos del profesional sanitario u organización que recibe la solicitud de servicio.">
+				>
+				["at0021"] = <
+					text = <"Secuencia">
+					description = <"Secuencia del servicio clínico especificado.">
+					comment = <"Sólo para su uso en asociación con la sección \"Servicio prestado\". Por ejemplo: registrar que se trata de la 3ª cita de fisioterapia, dentro de una secuencia planificada.">
+				>
+				["at0023"] = <
+					text = <"Servicio expirado">
+					description = <"La derivación ha expirado antes de que se haya completado el episodio de derivación.">
+				>
+				["at0025"] = <
+					text = <"Fecha/hora programada">
+					description = <"Fecha y/u hora en que está previsto realizar el servicio.">
+					comment = <"Sólo para su uso en asociación con la sección \"Servicio programado\".">
+				>
+				["at0026"] = <
+					text = <"Petición de servicio enviada">
+					description = <"Petición de servicio enviada.">
+				>
+				["at0027"] = <
+					text = <"Detalle del servicio">
+					description = <"Información estructurada acerca del servicio.">
+					comment = <"Se utiliza para recoger información detallada y estructurada sobre aspectos concretos del servicio.">
+				>
+				["at0028"] = <
+					text = <"Comentarios">
+					description = <"Información adicional sobre la actividad o el etapa del proceso no recogida en otros campos.">
+				>
+				["at0029"] = <
+					text = <"Representación multimedia">
+					description = <"Imagen digital, vídeo, diagrama u otro medio que represente el servicio.">
+				>
+				["at0031"] = <
+					text = <"Ampliación">
+					description = <"Información adicional necesaria para registrar contenido local o para alinearse con otros modelos/formalismos de referencia.">
+					comment = <"Por ejemplo: requisitos locales de información o metadatos adicionales para alinearlos con los equivalentes de FHIR.">
+				>
+				["at0032"] = <
+					text = <"Fecha/hora previstas">
+					description = <"Fecha y/u hora estimada en la que se pretende realizar el servicio.">
+					comment = <"La fecha/hora prevista puede expresarse como fecha/hora, intervalo de fecha/hora, duración o intervalo desde el momento de la planificación, o texto libre o codificado. Sólo para su uso en asociación con la sección \"Servicio previsto\".">
+				>
+				["at0035"] = <
+					text = <"Petición de servicio recibida">
+					description = <"Petición de servicio recibida por el proveedor de servicios.">
+				>
+				["at0036"] = <
+					text = <"Detalles adicionales">
+					description = <"Detalles estructurados adicionales sobre el servicio.">
+				>
+			>
+		>
+		["sq"] = <
+			items = <
+				["at0000"] = <
+					text = <"*Service(en)">
+					description = <"*A simple health-related service or activity delivered by a clinician, organisation or agency.(en)">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"*Service planned(en)">
+					description = <"*Service request to healthcare provider is planned.(en)">
+				>
+				["at0003"] = <
+					text = <"*Service scheduled(en)">
+					description = <"*An appointment for the service has been made.(en)">
+				>
+				["at0004"] = <
+					text = <"*Service carried out(en)">
+					description = <"*The service, or a single activity in a sequence of recurring service activities, has been carried out.(en)">
+				>
+				["at0005"] = <
+					text = <"*Service activity complete(en)">
+					description = <"*All service activities have been completed.(en)">
+				>
+				["at0006"] = <
+					text = <"*Service abandoned(en)">
+					description = <"*The referral has been ceased before the service has been completed.(en)">
+				>
+				["at0008"] = <
+					text = <"*Service postponed(en)">
+					description = <"*The planned service has been postponed.(en)">
+				>
+				["at0009"] = <
+					text = <"*Service cancelled(en)">
+					description = <"*The planned service has been cancelled prior to commencement.(en)">
+				>
+				["at0010"] = <
+					text = <"*Service suspended(en)">
+					description = <"*The service has been suspended without completion.(en)">
+				>
+				["at0011"] = <
+					text = <"*Service name(en)">
+					description = <"*Identification of the clinical service carried out.(en)">
+				>
+				["at0012"] = <
+					text = <"*Reason(en)">
+					description = <"*Reason that the activity or care pathway step for the identified service was carried out.(en)">
+				>
+				["at0013"] = <
+					text = <"*Description(en)">
+					description = <"*Narrative description about the service, as appropriate for the pathway step.(en)">
+				>
+				["at0014"] = <
+					text = <"*Service type(en)">
+					description = <"*Type of service carried out.(en)">
+				>
+				["at0015"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"*Requestor identifier(en)">
+					description = <"*The local ID assigned to the order by the healthcare provider or organisation requesting the service.(en)">
+				>
+				["at0017"] = <
+					text = <"*Requestor(en)">
+					description = <"*Details about the healthcare provider or organisation requesting the service.(en)">
+				>
+				["at0018"] = <
+					text = <"*Service provider identifier(en)">
+					description = <"*The ID assigned to the order by the provider fulfilling the service.(en)">
+				>
+				["at0019"] = <
+					text = <"*Receiver(en)">
+					description = <"*Details about the healthcare provider or organisation receiving the service request.(en)">
+				>
+				["at0021"] = <
+					text = <"*Sequence(en)">
+					description = <"*The sequence of the specified clinical service.(en)">
+				>
+				["at0023"] = <
+					text = <"*Service expired(en)">
+					description = <"*The referral has expired before the referral episode has been completed.(en)">
+				>
+				["at0025"] = <
+					text = <"*Scheduled date/time(en)">
+					description = <"*The date and/or time on which the service is intended to be performed.(en)">
+				>
+				["at0026"] = <
+					text = <"*Service request sent(en)">
+					description = <"*Request for service sent.(en)">
+				>
+				["at0027"] = <
+					text = <"*Service detail(en)">
+					description = <"*Structured information about the service.(en)">
+				>
+				["at0028"] = <
+					text = <"*Comment(en)">
+					description = <"*Additional narrative about the activity or care pathway step not captured in other fields.(en)">
+				>
+				["at0029"] = <
+					text = <"*Multimedia representation(en)">
+					description = <"*Digital image, video, diagram or other media representing the service.(en)">
+				>
+				["at0031"] = <
+					text = <"*Extension(en)">
+					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
+				>
+				["at0032"] = <
+					text = <"*Planned date/time(en)">
+					description = <"*The estimated date and/or time on which the service is intended to be performed.(en)">
+				>
+				["at0035"] = <
+					text = <"*Service request received(en)">
+					description = <"*Request for service received by the service provider.(en)">
+				>
+				["at0036"] = <
+					text = <"*Additional details(en)">
+					description = <"*Additional structured details about the service.(en)">
+				>
+			>
+		>
+		["af"] = <
+			items = <
+				["at0000"] = <
+					text = <"*Service(en)">
+					description = <"*A simple health-related service or activity delivered by a clinician, organisation or agency.(en)">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"*Service planned(en)">
+					description = <"*Service request to healthcare provider is planned.(en)">
+				>
+				["at0003"] = <
+					text = <"*Service scheduled(en)">
+					description = <"*An appointment for the service has been made.(en)">
+				>
+				["at0004"] = <
+					text = <"*Service carried out(en)">
+					description = <"*The service, or a single activity in a sequence of recurring service activities, has been carried out.(en)">
+				>
+				["at0005"] = <
+					text = <"*Service activity complete(en)">
+					description = <"*All service activities have been completed.(en)">
+				>
+				["at0006"] = <
+					text = <"*Service abandoned(en)">
+					description = <"*The referral has been ceased before the service has been completed.(en)">
+				>
+				["at0008"] = <
+					text = <"*Service postponed(en)">
+					description = <"*The planned service has been postponed.(en)">
+				>
+				["at0009"] = <
+					text = <"*Service cancelled(en)">
+					description = <"*The planned service has been cancelled prior to commencement.(en)">
+				>
+				["at0010"] = <
+					text = <"*Service suspended(en)">
+					description = <"*The service has been suspended without completion.(en)">
+				>
+				["at0011"] = <
+					text = <"*Service name(en)">
+					description = <"*Identification of the clinical service carried out.(en)">
+				>
+				["at0012"] = <
+					text = <"*Reason(en)">
+					description = <"*Reason that the activity or care pathway step for the identified service was carried out.(en)">
+				>
+				["at0013"] = <
+					text = <"*Description(en)">
+					description = <"*Narrative description about the service, as appropriate for the pathway step.(en)">
+				>
+				["at0014"] = <
+					text = <"*Service type(en)">
+					description = <"*Type of service carried out.(en)">
+				>
+				["at0015"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"*Requestor identifier(en)">
+					description = <"*The local ID assigned to the order by the healthcare provider or organisation requesting the service.(en)">
+				>
+				["at0017"] = <
+					text = <"*Requestor(en)">
+					description = <"*Details about the healthcare provider or organisation requesting the service.(en)">
+				>
+				["at0018"] = <
+					text = <"*Service provider identifier(en)">
+					description = <"*The ID assigned to the order by the provider fulfilling the service.(en)">
+				>
+				["at0019"] = <
+					text = <"*Receiver(en)">
+					description = <"*Details about the healthcare provider or organisation receiving the service request.(en)">
+				>
+				["at0021"] = <
+					text = <"*Sequence(en)">
+					description = <"*The sequence of the specified clinical service.(en)">
+				>
+				["at0023"] = <
+					text = <"*Service expired(en)">
+					description = <"*The referral has expired before the referral episode has been completed.(en)">
+				>
+				["at0025"] = <
+					text = <"*Scheduled date/time(en)">
+					description = <"*The date and/or time on which the service is intended to be performed.(en)">
+				>
+				["at0026"] = <
+					text = <"*Service request sent(en)">
+					description = <"*Request for service sent.(en)">
+				>
+				["at0027"] = <
+					text = <"*Service detail(en)">
+					description = <"*Structured information about the service.(en)">
+				>
+				["at0028"] = <
+					text = <"*Comment(en)">
+					description = <"*Additional narrative about the activity or care pathway step not captured in other fields.(en)">
+				>
+				["at0029"] = <
+					text = <"*Multimedia representation(en)">
+					description = <"*Digital image, video, diagram or other media representing the service.(en)">
+				>
+				["at0031"] = <
+					text = <"*Extension(en)">
+					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
+				>
+				["at0032"] = <
+					text = <"*Planned date/time(en)">
+					description = <"*The estimated date and/or time on which the service is intended to be performed.(en)">
+				>
+				["at0035"] = <
+					text = <"*Service request received(en)">
+					description = <"*Request for service received by the service provider.(en)">
+				>
+				["at0036"] = <
+					text = <"*Additional details(en)">
+					description = <"*Additional structured details about the service.(en)">
+				>
+			>
+		>
+		["aa"] = <
+			items = <
+				["at0000"] = <
+					text = <"Ayfaafaya">
+					description = <"sahlin qaafiyat luk axaw le ayfaf hinnay abnisso xayyowteh daylaabe, massoyna hinnay ejensik.">
+				>
+				["at0001"] = <
+					text = <"Caxa">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Ayfaf ekraarimteh">
+					description = <"Qaafiyat dacayrih xayyoosih ayfaf essero ekraarimteh.">
+				>
+				["at0003"] = <
+					text = <"Ayfaf xagnimeh">
+					description = <"Ayfaafay xagni yekkeh.">
+				>
+				["at0004"] = <
+					text = <"Ayfaf yekkeh">
+					description = <"Ayfaf, hinnay dubuk yan abnisso yaakumik ciggiilil qagaaqagitak ayfaf abnissoosa, gexsitteh.">
+				>
+				["at0005"] = <
+					text = <"Ayfaf abnisso gaba kalteh">
+					description = <"Inkih tan ayfaf taamoomi gaba kalteh.">
+				>
+				["at0006"] = <
+					text = <"Ayfaf cabeh">
+					description = <"Ayfaf gaba kalaamak afal tatrusiyya sooleh.">
+				>
+				["at0008"] = <
+					text = <"Ayfaf yexeereenih">
+					description = <"Ekraarimte ayfaf yexeereenih.">
+				>
+				["at0009"] = <
+					text = <"Ayfaf duugumteh">
+					description = <"ikraarimte ayfaf qimmisak naharal duugumteh.">
+				>
+				["at0010"] = <
+					text = <"Ayfaf waasimeh">
+					description = <"Ayfaf gaba kale kalah waasimeh yan.">
+				>
+				["at0011"] = <
+					text = <"Ayfaf migaq">
+					description = <"qaafiyat carkah ayfaafayih baxxaqsa tekkeh.">
+					comment = <"ceelalloh: 'Sarkoma MDT daffeyna' hinnay 'fizoterapih tatrusso'. baxsa le ayfaf migaq bediyyi qangor lih doorimeh, xiqqimmataamal.">
+				>
+				["at0012"] = <
+					text = <"Sabab">
+					description = <"Sabab too abnisso hinnay hanaawi gitih maaqatta baxxaqimteh tan ayfaafah gexsitteh sugte.">
+					comment = <"Ceelalloh: ayfaf duugeenim akkek soolisaanamak sabab. toh mafaxxinta tasjiil sabab umman gitih maaqatta too qammalsinta. Wohuk muxxi ta oyti liyyitte qaynat le ayfaf mattacooh gexsitik baxsa le sababitte yabbixeenimih hadaf le, axcih 'Udurruteh' 'biyaakite num liqna luk suge', hinnay xagnimeh yan xayyos ittallakleh exxah addat 'Duugume' sabab 'biyaakite isi mesenkaca milaageh'. Kassiisi: qaafiyat ascossih ayfaf mattacooh gexsit uguugus BARSIYYA.Ayfaf_essero archetype.">
+				>
+				["at0013"] = <
+					text = <"Baxxaqisiyya">
+					description = <"Ayfaf wagittaamal aydaadi baxxaqsa, giti maaqattah elle faxximtannal.">
+				>
+				["at0014"] = <
+					text = <"Ayfaf qaynat">
+					description = <"Quukumteh tan ayfaf qaynata.">
+					comment = <"ceelalloh: 'MDT angaarawa' akkek 'tatrusso'">
+				>
+				["at0015"] = <
+					text = <"Caxa">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"Essere baxxaqsa">
+					description = <"baaxoh addah mamaxxaga mixxaagimteh amri qaafiyat xayyoyse hinnay massoyna ayfaf esserta.">
+					comment = <"tah qeedalsim le arac mamaxxaga FHIR addat.">
+				>
+				["at0017"] = <
+					text = <"Essere">
+					description = <"Qaafiyat dacayroh xayyoose akkek ayfaf essertah tan massoynaanih addatino.">
+				>
+				["at0018"] = <
+					text = <"Ayfaf mattacooh mamaxxaga">
+					description = <"mamaxxaga mixxaagimteh amri xayyoyse ayfaf kibne.">
+					comment = <"tah qeedalsim le kibne mamaxxaga FHIR addat.">
+				>
+				["at0019"] = <
+					text = <"Hargeyna">
+					description = <"Qaafiyat dacayroh xayyoose akkek massoyna ayfaf essero hargaanamih addatino.">
+				>
+				["at0021"] = <
+					text = <"Midu">
+					description = <"qaafiyat carkah ayfaafayih yaakumik ciggil.">
+					comment = <"dubuk eglah xoqoyso ' ayfaf mattacoo' gitih maaqatta. ceelalloh: tasjiil too tah 3hayto fizoterapih xagni ekraarimte yaakumik ciggiilil.">
+				>
+				["at0023"] = <
+					text = <"Ayfaf wakti tatreh">
+					description = <"Tabsi footima gaba kaltaamak afal tatrussoh uddur tatreh.">
+				>
+				["at0025"] = <
+					text = <"Aysalu/wakti">
+					description = <"ayro kee/hinnay uddur ayfaf xayyoowem yuscuben.">
+					comment = <"dubuk eglah xoqoyso ' ayfaf yadwalitte' gitih maaqatta.">
+				>
+				["at0026"] = <
+					text = <"Ayfaf essero ruubimteh">
+					description = <"Ayfaf essero ruubeenih.">
+				>
+				["at0027"] = <
+					text = <"Ayfaf addatino">
+					description = <"Ayfaf wagsiisak xissiime oyta.">
+					comment = <"Ayfaafay baxsale xaquk addatinoleeh, rikkissimteh tan oytitte yabbixeenimih xoqoysima.">
+				>
+				["at0028"] = <
+					text = <"Mabla mattaco">
+					description = <"ossotinah aydaadi abnisso wagittaamal hinnay hanaawi gitih maaqatta gersi booxaaxil mabbuxsimta.">
+				>
+				["at0029"] = <
+					text = <"Mango ratteemah awlaytiino">
+					description = <"Xijitaal muuci, viidiyo, muucisso hinnay gersi ratteemah ayfaf awlisa.">
+				>
+				["at0031"] = <
+					text = <"Ayxeeriyya">
+					description = <"ossotina xaagi raqtem baaxoh addah addatino yabbixeenim hinnay gersi mandabbah ceelalloola/madabiinoo lih massoosaanama.">
+					comment = <"ceelalloh: baaxoh addah xaagih raqtam hinnay ossotinah oyti FHIR qeedaalissol massoosaanama.">
+				>
+				["at0032"] = <
+					text = <"Ekraarimte ayro/waqla">
+					description = <"Ayfaf xayyoowuh yucsuben ayro kee/hinnay uddur fayramol.">
+					comment = <"Ekraarimte ayro/wakti ayro/wakti, ayro/wakti fanat, uddur hinnay uddur fanat ekraariseenih yanin waktik, hinnay currik yan hinnay koox kutbeh addat baxxaqisaanam duudumtah. dubuk eglah xoqoyso ' ayfaf ekraarimte' gitih maaqatta.">
+				>
+				["at0035"] = <
+					text = <"Ayfaf essero oggolteh">
+					description = <"Ayfaf xayyoyse hargeh yan ayfaafay essero.">
+				>
+				["at0036"] = <
+					text = <"Ossotinah addatinoona">
+					description = <"Ayfaf wagsiisak ossotinah rikkissoh alhumitte.">
 				>
 			>
 		>
